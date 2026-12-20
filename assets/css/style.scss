@@ -1,9 +1,16 @@
 ---
 ---
+@font-face {
+    font-family: 'Jimmy Script';
+    src: url('fonts/JimmyScript-Rg.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 @import "{{ site.theme }}";
 
 /* Edit your header font and color below */
 h1 {
   color: #FFB6C1;
-  font-family: "Lucida Handwriting", serif;
+  font-family: 'Jimmy Script', cursive;
 }
