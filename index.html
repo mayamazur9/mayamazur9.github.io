@@ -1,83 +1,31 @@
 
+<script>
+    console.log("Starting map...");
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My European Journey</title>
+    const map = L.map('map').setView([50, 2], 5);
 
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <!-- Leaflet map styling -->
-    <link rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-</head>
-
-<body>
-
-    <h1 class="travel-title">My European Journey</h1>
-    <p class="subtitle">A little adventure across Europe ♡</p>
-
-    <div id="map"></div>
-
-    <!-- Leaflet map functionality -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-
-    <script>
-        // Create the map
-        const map = L.map('map');
-
-        // Add the map background
-        L.tileLayer(
-            'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-            {
-                attribution: '&copy; OpenStreetMap &copy; CARTO'
-            }
-        ).addTo(map);
-
-        // City coordinates
-        const london = [51.5074, -0.1278];
-        const paris = [48.8566, 2.3522];
-
-        // Set the map view to show both cities
-        map.fitBounds([london, paris], {
-            padding: [60, 60]
-        });
-
-        // Create custom city markers
-        function addCity(name, coordinates, page) {
-
-            const marker = L.marker(coordinates, {
-                icon: L.divIcon({
-                    className: 'city-marker',
-                    html: '<span>♥</span>',
-                    iconSize: [30, 30],
-                    iconAnchor: [15, 15]
-                })
-            }).addTo(map);
-
-            marker.bindTooltip(name);
-
-            // Click city to open its page
-            marker.on('click', function() {
-                window.location.href = page;
-            });
+    L.tileLayer(
+        'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+        {
+            attribution: '&copy; OpenStreetMap contributors'
         }
+    ).addTo(map);
 
-        // Add cities
-        addCity('London', london, 'london.html');
-        addCity('Paris', paris, 'paris.html');
+    L.marker([51.5074, -0.1278])
+        .addTo(map)
+        .bindPopup('London, England');
 
-        // Draw the travel path
-        L.polyline([london, paris], {
-            color: '#ad7775',
-            weight: 3,
-            dashArray: '6, 10',
-            opacity: 0.9
-        }).addTo(map);
+    L.marker([48.8566, 2.3522])
+        .addTo(map)
+        .bindPopup('Paris, France');
 
-    </script>
+    L.polyline([
+        [51.5074, -0.1278],
+        [48.8566, 2.3522]
+    ], {
+        color: '#ad7775',
+        dashArray: '6, 10'
+    }).addTo(map);
 
-</body>
-</html>
+</script>
+
