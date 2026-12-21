@@ -1,28 +1,13 @@
----
----
+
+/* Jimmy Script font */
 @font-face {
     font-family: 'Jimmy Script';
-    src: url('fonts/JimmyScript-Rg.otf') format('opentype');
+    src: url('../../fonts/JimmyScript-Rg.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
-    text-align: center;
 }
 
-@import "{{ site.theme }}";
-
-/* Edit your header font and color below */
-h1 {
-  color: #FFB6C1;
-  font-family: 'Jimmy Script', cursive;
-    text-align: center;
-}
-
-
-@font-face {
-    font-family: 'Jimmy Script';
-    src: url('fonts/JimmyScript-Rg.otf') format('opentype');
-}
-
+/* Overall website */
 body {
     background-color: #f7f0e6;
     margin: 0;
@@ -31,13 +16,16 @@ body {
     color: #59483e;
 }
 
+/* Main heading */
 .travel-title {
     font-family: 'Jimmy Script', cursive;
     font-size: 55px;
     font-weight: normal;
+    color: #FFB6C1;
     margin-bottom: 5px;
 }
 
+/* Subtitle */
 .subtitle {
     font-family: Georgia, serif;
     font-style: italic;
@@ -46,6 +34,7 @@ body {
     margin-bottom: 35px;
 }
 
+/* Map */
 #map {
     height: 550px;
     width: 90%;
@@ -55,7 +44,7 @@ body {
     border-radius: 5px;
 }
 
-/* Custom heart-shaped city markers */
+/* City markers */
 .city-marker {
     background: #ad7775;
     color: white;
@@ -67,3 +56,4 @@ body {
     cursor: pointer;
     box-shadow: 0 2px 5px #88766a;
 }
+
