@@ -62,9 +62,10 @@
         const interlaken= [46.68387, 7.86638]
         const madrid= [40.416775, -3.703790]
         const granada= [37.178055, -3.600833]
+        const barcelona= [41.387016, 2.170047]
 
         // Set the map view to show both cities
-        map.fitBounds([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid, granada], {
+        map.fitBounds([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid, granada, barcelona], {
             padding: [60, 60]
         });
 
@@ -98,9 +99,10 @@
         addCity('Interlaken', interlaken, 'interlaken.html');
         addCity('Madrid', madrid, 'madrid.html');
         addCity('Granada', granada, 'granada.html');
+        addCity('Barcelona', barcelona, 'barcelona.html');
 
         // Draw the travel path
-        L.polyline([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid, granada, madrid], {
+        L.polyline([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid, granada, madrid, barcelona], {
             color: '#ad7775',
             weight: 3,
             dashArray: '6, 10',
