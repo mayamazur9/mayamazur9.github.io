@@ -60,9 +60,10 @@
         const florence= [43.769562, 11.255814]
         const milan= [45.46427, 9.18951]
         const interlaken= [46.68387, 7.86638]
+        const madrid= [40.416775, -3.703790]
 
         // Set the map view to show both cities
-        map.fitBounds([london, paris, amsterdamn, prauge, florence, milan, interlaken], {
+        map.fitBounds([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid], {
             padding: [60, 60]
         });
 
@@ -94,9 +95,10 @@
         addCity('Florence', florence, 'florence.html');
         addCity('Milan', milan, 'milan.html');
         addCity('Interlaken', interlaken, 'interlaken.html');
+        addCity('Madrid', madrid, 'madrid.html');
 
         // Draw the travel path
-        L.polyline([london, paris, amsterdamn, prauge, florence, milan, interlaken], {
+        L.polyline([london, paris, amsterdamn, prauge, florence, milan, interlaken, madrid], {
             color: '#ad7775',
             weight: 3,
             dashArray: '6, 10',
