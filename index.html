@@ -2,28 +2,36 @@
 <script>
     console.log("Starting map...");
 
+    // Create the map
     const map = L.map('map').setView([50, 2], 5);
 
-   L.tileLayer(
-    'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
-    {
-        attribution: '&copy; OpenStreetMap contributors'
-    }
-).addTo(map);
+    // Load the map background
+    L.tileLayer(
+        'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+        {
+            attribution: '&copy; OpenStreetMap &copy; CARTO',
+            subdomains: 'abcd',
+            maxZoom: 19
+        }
+    ).addTo(map);
 
+    // Add London
     L.marker([51.5074, -0.1278])
         .addTo(map)
         .bindPopup('London, England');
 
+    // Add Paris
     L.marker([48.8566, 2.3522])
         .addTo(map)
         .bindPopup('Paris, France');
 
+    // Connect London to Paris
     L.polyline([
         [51.5074, -0.1278],
         [48.8566, 2.3522]
     ], {
         color: '#ad7775',
+        weight: 3,
         dashArray: '6, 10'
     }).addTo(map);
 
