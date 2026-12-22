@@ -56,9 +56,10 @@
         const london = [51.5074, -0.1278];
         const paris = [48.8566, 2.3522];
         const amsterdamn= [52.37425, 4.89460]
+        const prauge= [50.08804, 14.42076]
 
         // Set the map view to show both cities
-        map.fitBounds([london, paris, amsterdamn], {
+        map.fitBounds([london, paris, amsterdamn, prauge], {
             padding: [60, 60]
         });
 
@@ -86,9 +87,10 @@
         addCity('London', london, 'london.html');
         addCity('Paris', paris, 'paris.html');
         addCity('Amsterdamn', amsterdamn, 'amsterdamn.html');
+        addCity('Prauge', prauge, 'prauge.html');
 
         // Draw the travel path
-        L.polyline([london, paris, amsterdamn], {
+        L.polyline([london, paris, amsterdamn, prauge], {
             color: '#ad7775',
             weight: 3,
             dashArray: '6, 10',
