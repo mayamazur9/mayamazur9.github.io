@@ -58,14 +58,14 @@
         const amsterdam= [52.37425, 4.89460]
         const prauge= [50.08804, 14.42076]
         const florence= [43.769562, 11.255814]
-        const milan= [45.46427, 9.18951]
+
         const interlaken= [46.68387, 7.86638]
         const madrid= [40.416775, -3.703790]
         const granada= [37.178055, -3.600833]
         const barcelona= [41.387016, 2.170047]
 
         // Set the map view to show both cities
-        map.fitBounds([london, paris, amsterdam, prauge, florence, milan, interlaken, madrid, granada, barcelona], {
+        map.fitBounds([london, paris, amsterdam, prauge, florence, interlaken, madrid, granada, barcelona], {
             padding: [60, 60]
         });
 
@@ -95,14 +95,14 @@
         addCity('Amsterdam', amsterdam, 'https://gazelle-bwjqth.my.canva.site/amsterdam');
         addCity('Prauge', prauge, 'https://gazelle-bwjqth.my.canva.site/prague');
         addCity('Florence', florence, 'https://gazelle-bwjqth.my.canva.site/florence');
-        addCity('Milan', milan, 'milan.html');
+    
         addCity('Interlaken', interlaken, 'interlaken.html');
         addCity('Madrid', madrid, 'madrid.html');
         addCity('Granada', granada, 'granada.html');
         addCity('Barcelona', barcelona, 'barcelona.html');
 
         // Draw the travel path
-        L.polyline([london, paris, amsterdam, prauge, florence, milan, interlaken, madrid, granada, madrid, barcelona], {
+        L.polyline([london, paris, amsterdam, prauge, florence, interlaken, madrid, granada, madrid, barcelona], {
             color: '#ad7775',
             weight: 3,
             dashArray: '6, 10',
